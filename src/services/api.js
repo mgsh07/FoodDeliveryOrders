@@ -3,9 +3,9 @@ import axios from 'axios'
 const BASE_URL = 'https://t4e-testserver.onrender.com/api'
 
 const API_CREDENTIALS = {
-  studentId: import.meta.env.VITE_STUDENT_ID ?? 'E0123017',
+  studentId: import.meta.env.VITE_STUDENT_ID ?? 'E0123038',
   set: import.meta.env.VITE_DATASET_SET ?? 'setA',
-  password: import.meta.env.VITE_STUDENT_PASSWORD ?? '221607',
+  password: import.meta.env.VITE_STUDENT_PASSWORD ?? '624563',
 }
 
 const extractOrders = (payload) => {
